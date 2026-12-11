@@ -7,7 +7,7 @@ CTF jouable entièrement dans le navigateur : un **terminal simulé** de la mach
 
 ## Lancer le jeu
 
-Ouvre `index.html` dans un navigateur, ou active GitHub Pages sur la branche `main`. Aucune installation, aucun serveur.
+Ouvre `index.html` dans un navigateur, ou active GitHub Pages sur la branche `main`. Aucune installation, aucun serveur. liens web https://vbenji23.github.io/antenne-rouge-ctf/
 
 ## Les 20 épreuves
 
